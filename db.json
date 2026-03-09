@@ -1,0 +1,87 @@
+{
+  "properties": [
+    {
+      "id": "1",
+      "title": "Maison de campagne",
+      "address": "456 Chemin des Fleurs",
+      "price": 250,
+      "views": 1,
+      "available": false,
+      "ratings": [
+        1
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Studio en centre-ville",
+      "address": "789 Avenue du Centre",
+      "price": 800,
+      "views": 2,
+      "available": true,
+      "ratings": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Villa avec piscine",
+      "address": "12 Rue des Palmiers",
+      "price": 1200,
+      "views": 0,
+      "available": false,
+      "ratings": []
+    },
+    {
+      "id": "4",
+      "title": "Appartement moderne",
+      "address": "34 Boulevard République",
+      "price": 450,
+      "views": 1,
+      "available": false,
+      "ratings": []
+    }
+  ],
+  "reservations": [
+    {
+      "id": "c786",
+      "propertyId": "2",
+      "tenantName": "sahar",
+      "phone": "92437035",
+      "startDate": "2026-03-15",
+      "endDate": "2026-03-22"
+    },
+    {
+      "id": "32a0",
+      "propertyId": "4",
+      "tenantName": "monia",
+      "phone": "+21692437035",
+      "startDate": "2026-03-11",
+      "endDate": "2026-03-09"
+    },
+    {
+      "id": "3370",
+      "propertyId": "1",
+      "tenantName": "fd",
+      "phone": "vdfvsd",
+      "startDate": "2026-03-10",
+      "endDate": "2026-03-12"
+    }
+  ],
+  "newProperties": [
+    {
+      "id": "5",
+      "title": "Appartement lumineux",
+      "description": "Bel appartement 2 chambres au centre-ville.",
+      "price": "1200€/mois",
+      "image": "https://via.placeholder.com/300x200.png?text=Appartement+1"
+    },
+    {
+      "id": "6",
+      "title": "Maison avec jardin",
+      "description": "Maison familiale avec grand jardin.",
+      "price": "2200€/mois",
+      "image": "https://via.placeholder.com/300x200.png?text=Maison+2"
+    }
+  ]
+}
